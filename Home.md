@@ -1,1 +1,1 @@
-Welcome to the service_with_hooks wiki1
+Welcome to the service_with_hooks wiki
